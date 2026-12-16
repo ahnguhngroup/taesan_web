@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>전략 A 평가 결과 2026-12-16 14:40:51</title>
+<title>전략 A 평가 결과 2026-12-16 15:10:32</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -254,8 +254,8 @@
 </script>
 </head>
 <body>
-<h1>전략 A 평가 결과 — 전체 29종목 &nbsp;<small style="color:#7fb3d3">[슬롯 14:30]</small></h1>
-<div class="meta time-meta"><span class="time-label">생성</span><span class="time-val" id="created-at">2026-12-16 14:40:51</span><span class="time-sep">|</span><span class="time-label">현재</span><span class="time-val" id="clock-now"></span></div>
+<h1>전략 A 평가 결과 — 전체 31종목 &nbsp;<small style="color:#7fb3d3">[슬롯 15:00]</small></h1>
+<div class="meta time-meta"><span class="time-label">생성</span><span class="time-val" id="created-at">2026-12-16 15:10:32</span><span class="time-sep">|</span><span class="time-label">현재</span><span class="time-val" id="clock-now"></span></div>
 <div class="filter-bar">
   선별 기준:
   <span class="badge">점수 ≥ 6/11점</span>
@@ -265,7 +265,7 @@
   <span class="badge">공매도 3일평균 &lt; 10%</span>
   <span class="badge">직전일 공매도 &lt; 10%</span>
   
-  &nbsp;&nbsp;→ 평가 <span class="count">29종목</span> / 선정 <span class="count">3종목</span>
+  &nbsp;&nbsp;→ 평가 <span class="count">31종목</span> / 선정 <span class="count">2종목</span>
   <button type="button" class="btn-clear-hl" id="btn-clear-highlight" title="체크한 행 강조를 모두 해제">강조 전체 해제</button>
   <button type="button" class="btn-clear-hl" id="btn-exp-csv" title="강조 체크한 종목을 CSV(종목명,코드)로 저장 — realtime_kium.csv">✔ CSV 저장</button>
   <button type="button" class="btn-clear-hl" id="btn-exp-xlsx" title="강조 체크한 종목을 엑셀(종목코드,종목명)로 저장 — realtime_ls.xlsx">✔ 엑셀 저장</button>
@@ -302,9 +302,9 @@
       <th class="sortable">호가비율<br>(매수/매도)</th>
       <th class="sortable">잔량차이<br>(매수-매도)</th>
       <th class="sortable">공매도<br>3일평균</th>
-      <th class="sortable">공매도 D-0<br><small style="color:#888">2026-12-15</small></th>
-      <th class="sortable">공매도 D-1<br><small style="color:#888">2026-12-14</small></th>
-      <th class="sortable">공매도 D-2<br><small style="color:#888">2026-12-11</small></th>
+      <th class="sortable">공매도 D-0<br><small style="color:#888">─</small></th>
+      <th class="sortable">공매도 D-1<br><small style="color:#888">─</small></th>
+      <th class="sortable">공매도 D-2<br><small style="color:#888">─</small></th>
       <th class="sortable" title="외인+기관 동반 순매수 연속 일수">연속<br><small>수급</small></th>
       <th class="sortable" title="종가 ÷ 20일선 − 1 (0~3% 적정, 7%↑ 과열)">이격도<br><small>20일선</small></th>
       <th class="sortable" title="ATR(14) ÷ 종가 — 일평균 진폭">ATR<br><small>%</small></th>
@@ -315,178 +315,22 @@
   </thead>
   <tbody>
     
-        <tr class="sel-row" data-price="486500" data-vol="589852" data-flu="1.99">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="006400">006400</td>
-          <td class="name" data-val="삼성SDI">삼성SDI</td>
-          <td data-val="2" style="color:#2ecc71;font-weight:bold">★ 기본</td>
-          <td class="score" data-val="6">6점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.34% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.74% (기준 ≥ +0.3%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="현재가-시가 +3.07%">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최근 3분봉 저점 연속 상승">✓</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.74 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.11 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 3.4% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="486500" style="font-weight:bold">486,500원</td>
-          <td data-val="1.99" style="color:#c0392b;font-weight:bold">▲1.99%</td>
-          <td data-val="589852">589,852</td>
-          <td data-val="0.11" style="color:#27ae60;font-weight:bold">0.11<br><small>매도우위</small></td>
-          <td data-val="-20812" style="color:#e74c3c" title="매수 2,643 / 매도 23,455">-20,812</td>
-          <td data-val="5.71" style="color:#f39c12">5.7%</td>
-          <td data-val="9.02" style="color:#e0e0e0">9.0%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="2.88" style="color:#e0e0e0">2.9%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="5.22" style="color:#e0e0e0">5.2%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="5.73" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+5.7%</td><td data-val="6.48" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.5%</td><td data-val="1.8" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+1.8%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > 삼  성 > 신한투자증권 > KB증권 > 미래에셋<br>
-            <span class="label">매도상위</span> 키움증권 > 미래에셋 > 한국투자증권 > 삼  성 > KB증권<br>
-            <span class="label">외국계 매수</span> 없음
-            <br>
-            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
-          </td>
-        </tr>
-        <tr class="sel-row" data-price="21400" data-vol="443415" data-flu="1.18">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="323410">323410</td>
-          <td class="name" data-val="카카오뱅크">카카오뱅크</td>
-          <td data-val="2" style="color:#2ecc71;font-weight:bold">★ 기본</td>
-          <td class="score" data-val="6">6점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.69% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.70% (기준 ≥ +0.3%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="현재가-시가 +1.18%">✓</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.27 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.61 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 9.4% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="21400" style="font-weight:bold">21,400원</td>
-          <td data-val="1.18" style="color:#c0392b;font-weight:bold">▲1.18%</td>
-          <td data-val="443415">443,415</td>
-          <td data-val="0.61" style="color:#27ae60;font-weight:bold">0.61<br><small>매도우위</small></td>
-          <td data-val="-7976" style="color:#e74c3c" title="매수 12,475 / 매도 20,451">-7,976</td>
-          <td data-val="9.14" style="color:#f39c12">9.1%</td>
-          <td data-val="9.23" style="color:#e0e0e0">9.2%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="9.74" style="color:#e0e0e0">9.7%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="8.46" style="color:#e0e0e0">8.5%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-3.88" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-3.9%</td><td data-val="4.16" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.2%</td><td data-val="-4.72" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-4.7%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
-          <td class="detail">
-            <span class="label">매수상위</span> BNP파리바 > 키움증권 > 리딩투자 > NH투자증권 > 모건스탠리<br>
-            <span class="label">매도상위</span> 키움증권 > 한국투자증권 > NH투자증권 > 삼  성 > 골드만삭스<br>
-            <span class="label">외국계 매수</span> 모건스탠리, BNP파리바
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 골드만삭스<br>
-            <span class="reason">일반매수: 키움 매도 상위, 외국계 매수(2) > 매도(1)</span>
-          </td>
-        </tr>
-        <tr class="sel-row" data-price="69000" data-vol="127437" data-flu="0.73">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="011790">011790</td>
-          <td class="name" data-val="SKC">SKC</td>
-          <td data-val="2" style="color:#2ecc71;font-weight:bold">★ 기본</td>
-          <td class="score" data-val="6">6점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.75% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.88% (기준 ≥ +0.3%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="현재가-시가 +1.77%">✓</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.62 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.73 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 10.8% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="69000" style="font-weight:bold">69,000원</td>
-          <td data-val="0.73" style="color:#c0392b;font-weight:bold">▲0.73%</td>
-          <td data-val="127437">127,437</td>
-          <td data-val="0.73" style="color:#27ae60;font-weight:bold">0.73<br><small>매도우위</small></td>
-          <td data-val="-422" style="color:#e74c3c" title="매수 1,139 / 매도 1,561">-422</td>
-          <td data-val="5.7" style="color:#f39c12">5.7%</td>
-          <td data-val="8.75" style="color:#e0e0e0">8.8%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="5.03" style="color:#e0e0e0">5.0%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="3.32" style="color:#e0e0e0">3.3%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-1.76" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-1.8%</td><td data-val="6.85" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.8%</td><td data-val="-8.16" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-8.2%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > NH투자증권 > 신한투자증권 > 한국투자증권 > 삼  성<br>
-            <span class="label">매도상위</span> 키움증권 > 신한투자증권 > NH투자증권 > 미래에셋 > 유안타<br>
-            <span class="label">외국계 매수</span> 없음
-            <br>
-            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
-          </td>
-        </tr>
-        <tr data-price="38250" data-vol="568681" data-flu="4.37">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="001450">001450</td>
-          <td class="name" data-val="현대해상">현대해상</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="5">5점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.08% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.41% (기준 ≥ +0.3%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="현재가-시가 +4.37%">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최근 3분봉 저점 연속 상승">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최신 분봉 거래량 > 4봉 전">✓</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.85 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.90 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 4.4% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="38250" style="font-weight:bold">38,250원</td>
-          <td data-val="4.37" style="color:#c0392b;font-weight:bold">▲4.37%</td>
-          <td data-val="568681">568,681</td>
-          <td data-val="0.9" style="color:#27ae60;font-weight:bold">0.90<br><small>매도우위</small></td>
-          <td data-val="-376" style="color:#e74c3c" title="매수 3,546 / 매도 3,922">-376</td>
-          <td data-val="8.56" style="color:#f39c12">8.6%</td>
-          <td data-val="5.28" style="color:#e0e0e0">5.3%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="7.94" style="color:#e0e0e0">7.9%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="12.46" style="color:#e74c3c">12.5%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="3.05" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+3.0%</td><td data-val="4.23" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.2%</td><td data-val="-3.36" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-3.4%</td>
-          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 한국투자증권 > 한  화 > 삼  성 > NH투자증권 > 신한투자증권<br>
-            <span class="label">매도상위</span> 메리츠 > C.L.S.A 증권 > SK증권 > JP모간서울 > 메릴린치<br>
-            <span class="label">외국계 매수</span> 없음
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, C.L.S.A 증권, 메릴린치<br>
-            <span class="reason">매수금지: 외국계 매도 3개 단독 이탈 → ['JP모간서울', 'C.L.S.A 증권', '메릴린치']</span>
-          </td>
-        </tr>
-        <tr data-price="36200" data-vol="5392142" data-flu="-7.3">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="377300">377300</td>
-          <td class="name" data-val="카카오페이">카카오페이</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="5">5점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +2.54% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.23% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -16.30%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래량비 1.77 (기준 ≥ 1.31)">✓</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 10.67 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 8.5% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="36200" style="font-weight:bold">36,200원</td>
-          <td data-val="-7.3" style="color:#2980b9;font-weight:bold">▼7.30%</td>
-          <td data-val="5392142">5,392,142</td>
-          <td data-val="10.67" style="color:#e74c3c;font-weight:bold">10.67<br><small>매수우위</small></td>
-          <td data-val="61612" style="color:#27ae60" title="매수 67,984 / 매도 6,372">+61,612</td>
-          <td data-val="7.94" style="color:#f39c12">7.9%</td>
-          <td data-val="6.46" style="color:#e0e0e0">6.5%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="7.59" style="color:#e0e0e0">7.6%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="9.77" style="color:#e0e0e0">9.8%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="24.23" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+24.2%</td><td data-val="5.86" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.9%</td><td data-val="29.96" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+30.0%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > 미래에셋 > NH투자증권 > 삼  성 > 한국투자증권<br>
-            <span class="label">매도상위</span> 키움증권 > 삼  성 > NH투자증권 > 미래에셋 > 한국투자증권<br>
-            <span class="label">외국계 매수</span> 없음
-            <br>
-            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
-          </td>
-        </tr>
-        <tr data-price="26250" data-vol="384777" data-flu="2.54">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="004990">004990</td>
-          <td class="name" data-val="롯데지주">롯데지주</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="5">5점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.19% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.97% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +3.35%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.66 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.85 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 8.6% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="26250" style="font-weight:bold">26,250원</td>
-          <td data-val="2.54" style="color:#c0392b;font-weight:bold">▲2.54%</td>
-          <td data-val="384777">384,777</td>
-          <td data-val="0.85" style="color:#27ae60;font-weight:bold">0.85<br><small>매도우위</small></td>
-          <td data-val="-258" style="color:#e74c3c" title="매수 1,498 / 매도 1,756">-258</td>
-          <td data-val="4.1" style="color:#27ae60">4.1%</td>
-          <td data-val="5.37" style="color:#e0e0e0">5.4%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="4.5" style="color:#e0e0e0">4.5%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="2.44" style="color:#e0e0e0">2.4%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="7.56" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+7.6%</td><td data-val="5.51" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.5%</td><td data-val="9.65" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+9.7%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > 신한투자증권 > 한국투자증권 > NH투자증권 > KB증권<br>
-            <span class="label">매도상위</span> 키움증권 > 미래에셋 > NH투자증권 > 다올투자증권 > JP모간서울<br>
-            <span class="label">외국계 매수</span> 없음
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
-            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
-          </td>
-        </tr>
-        <tr data-price="994000" data-vol="2277" data-flu="-0.1">
+        <tr class="sel-row" data-price="998000" data-vol="2372" data-flu="0.3">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="003240">003240</td>
           <td class="name" data-val="태광산업">태광산업</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="5">5점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.98% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.30% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -0.10%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최신 분봉 거래량 > 4봉 전">✓</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.62 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 2.63 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 9.6% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="994000" style="font-weight:bold">994,000원</td>
-          <td data-val="-0.1" style="color:#2980b9;font-weight:bold">▼0.10%</td>
-          <td data-val="2277">2,277</td>
-          <td data-val="2.63" style="color:#e74c3c;font-weight:bold">2.63<br><small>매수우위</small></td>
-          <td data-val="49" style="color:#27ae60" title="매수 79 / 매도 30">+49</td>
-          <td data-val="5.42" style="color:#f39c12">5.4%</td>
-          <td data-val="3.77" style="color:#e0e0e0">3.8%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="4.79" style="color:#e0e0e0">4.8%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="7.69" style="color:#e0e0e0">7.7%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="2" style="color:#2ecc71;font-weight:bold">★ 기본</td>
+          <td class="score" data-val="6">6점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.98% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.30% (기준 ≥ +0.3%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="현재가-시가 +0.30%">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최근 3분봉 저점 연속 상승">✓</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.65 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 5.66 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 9.2% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="998000" style="font-weight:bold">998,000원</td>
+          <td data-val="0.3" style="color:#c0392b;font-weight:bold">▲0.30%</td>
+          <td data-val="2372">2,372</td>
+          <td data-val="5.66" style="color:#e74c3c;font-weight:bold">5.66<br><small>매수우위</small></td>
+          <td data-val="149" style="color:#27ae60" title="매수 181 / 매도 32">+149</td>
+          <td data-val="0.0" style="color:#27ae60">0.0%</td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
           <td data-val="476.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">476일</td><td data-val="8.7" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+8.7%</td><td data-val="5.75" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.8%</td><td data-val="8.56" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+8.6%</td>
           <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
           <td class="detail">
@@ -497,70 +341,122 @@
             <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
           </td>
         </tr>
-        <tr data-price="52300" data-vol="28526" data-flu="-1.13">
+        <tr class="sel-row" data-price="26200" data-vol="422927" data-flu="2.34">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="103140">103140</td>
-          <td class="name" data-val="풍산">풍산</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="4">4점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.30% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.19% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.13%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.47 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.97 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 9.9% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="52300" style="font-weight:bold">52,300원</td>
-          <td data-val="-1.13" style="color:#2980b9;font-weight:bold">▼1.13%</td>
-          <td data-val="28526">28,526</td>
-          <td data-val="0.97" style="color:#27ae60;font-weight:bold">0.97<br><small>매도우위</small></td>
-          <td data-val="-41" style="color:#e74c3c" title="매수 1,315 / 매도 1,356">-41</td>
-          <td data-val="8.9" style="color:#f39c12">8.9%</td>
-          <td data-val="3.6" style="color:#e0e0e0">3.6%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="17.78" style="color:#e74c3c">17.8%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="5.33" style="color:#e0e0e0">5.3%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="4.41" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+4.4%</td><td data-val="5.12" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.1%</td><td data-val="-0.44" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-0.4%</td>
+          <td class="code" data-val="004990">004990</td>
+          <td class="name" data-val="롯데지주">롯데지주</td>
+          <td data-val="2" style="color:#2ecc71;font-weight:bold">★ 기본</td>
+          <td class="score" data-val="6">6점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.19% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.97% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +3.15%">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최근 3분봉 저점 연속 상승">✓</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.72 (기준 ≥ 1.42)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.41 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 8.8% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="26200" style="font-weight:bold">26,200원</td>
+          <td data-val="2.34" style="color:#c0392b;font-weight:bold">▲2.34%</td>
+          <td data-val="422927">422,927</td>
+          <td data-val="0.41" style="color:#27ae60;font-weight:bold">0.41<br><small>매도우위</small></td>
+          <td data-val="-2445" style="color:#e74c3c" title="매수 1,709 / 매도 4,154">-2,445</td>
+          <td data-val="4.1" style="color:#27ae60">4.1%</td>
+          <td data-val="5.37" style="color:#e0e0e0">5.4%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="4.5" style="color:#e0e0e0">4.5%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="2.44" style="color:#e0e0e0">2.4%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="7.56" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+7.6%</td><td data-val="5.51" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.5%</td><td data-val="9.65" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+9.7%</td>
           <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
           <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > 한국투자증권 > 미래에셋 > JP모간서울 > 모건스탠리<br>
-            <span class="label">매도상위</span> 키움증권 > 신한투자증권 > JP모간서울 > 미래에셋 > NH투자증권<br>
-            <span class="label">외국계 매수</span> JP모간서울, 모건스탠리
+            <span class="label">매수상위</span> 키움증권 > 신한투자증권 > 한국투자증권 > NH투자증권 > KB증권<br>
+            <span class="label">매도상위</span> 키움증권 > NH투자증권 > 미래에셋 > JP모간서울 > 다올투자증권<br>
+            <span class="label">외국계 매수</span> 없음
             &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
             <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
           </td>
         </tr>
-        <tr data-price="29700" data-vol="234864" data-flu="-1.33">
+        <tr data-price="483500" data-vol="629618" data-flu="1.36">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="004020">004020</td>
-          <td class="name" data-val="현대제철">현대제철</td>
+          <td class="code" data-val="006400">006400</td>
+          <td class="name" data-val="삼성SDI">삼성SDI</td>
           <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="4">4점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.72% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.33% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -0.67%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.39 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.95 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 7.5% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="29700" style="font-weight:bold">29,700원</td>
-          <td data-val="-1.33" style="color:#2980b9;font-weight:bold">▼1.33%</td>
-          <td data-val="234864">234,864</td>
-          <td data-val="1.95" style="color:#e74c3c;font-weight:bold">1.95<br><small>매수우위</small></td>
-          <td data-val="6040" style="color:#27ae60" title="매수 12,399 / 매도 6,359">+6,040</td>
-          <td data-val="4.21" style="color:#27ae60">4.2%</td>
-          <td data-val="7.1" style="color:#e0e0e0">7.1%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="3.55" style="color:#e0e0e0">3.5%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="1.98" style="color:#e0e0e0">2.0%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="5.63" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+5.6%</td><td data-val="5.42" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.4%</td><td data-val="0.99" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+1.0%</td>
+          <td class="score" data-val="5">5점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.34% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.74% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +2.44%">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최근 3분봉 저점 연속 상승">✓</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.79 (기준 ≥ 1.42)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.92 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 4.0% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="483500" style="font-weight:bold">483,500원</td>
+          <td data-val="1.36" style="color:#c0392b;font-weight:bold">▲1.36%</td>
+          <td data-val="629618">629,618</td>
+          <td data-val="0.92" style="color:#27ae60;font-weight:bold">0.92<br><small>매도우위</small></td>
+          <td data-val="-320" style="color:#e74c3c" title="매수 3,493 / 매도 3,813">-320</td>
+          <td data-val="5.71" style="color:#f39c12">5.7%</td>
+          <td data-val="9.02" style="color:#e0e0e0">9.0%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="2.88" style="color:#e0e0e0">2.9%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="5.22" style="color:#e0e0e0">5.2%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="5.73" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+5.7%</td><td data-val="6.48" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.5%</td><td data-val="1.8" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+1.8%</td>
           <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
           <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > NH투자증권 > 씨티그룹 > 삼  성 > 한  화<br>
-            <span class="label">매도상위</span> 키움증권 > 삼  성 > NH투자증권 > JP모간서울 > 미래에셋<br>
+            <span class="label">매수상위</span> 키움증권 > 삼  성 > 신한투자증권 > KB증권 > 씨티그룹<br>
+            <span class="label">매도상위</span> 키움증권 > 미래에셋 > 한국투자증권 > 삼  성 > KB증권<br>
             <span class="label">외국계 매수</span> 씨티그룹
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
+            <br>
             <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
           </td>
         </tr>
-        <tr data-price="99700" data-vol="114976" data-flu="-1.09">
+        <tr data-price="171000" data-vol="1072413" data-flu="4.97">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="042700">042700</td>
+          <td class="name" data-val="한미반도체">한미반도체</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="5">5점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.47% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.67% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +7.28%">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최근 3분봉 저점 연속 상승">✓</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래량비 1.75 (기준 ≥ 1.42)">✓</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.34 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 7.1% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="171000" style="font-weight:bold">171,000원</td>
+          <td data-val="4.97" style="color:#c0392b;font-weight:bold">▲4.97%</td>
+          <td data-val="1072413">1,072,413</td>
+          <td data-val="1.34" style="color:#e74c3c;font-weight:bold">1.34<br><small>매수우위</small></td>
+          <td data-val="275" style="color:#27ae60" title="매수 1,080 / 매도 805">+275</td>
+          <td data-val="0.0" style="color:#27ae60">0.0%</td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-1.39" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-1.4%</td><td data-val="8.23" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">8.2%</td><td data-val="-7.55" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-7.5%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 한국투자증권 > 골드만삭스 > 삼  성 > 키움증권 > JP모간서울<br>
+            <span class="label">매도상위</span> 키움증권 > 삼  성 > 메릴린치 > 한국투자증권 > NH투자증권<br>
+            <span class="label">외국계 매수</span> JP모간서울, 골드만삭스
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 메릴린치<br>
+            <span class="reason">일반매수: 키움 매도 상위, 외국계 매수(2) > 매도(1)</span>
+          </td>
+        </tr>
+        <tr data-price="36000" data-vol="5657427" data-flu="-7.81">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="377300">377300</td>
+          <td class="name" data-val="카카오페이">카카오페이</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="5">5점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +2.54% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.23% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -16.76%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래량비 1.86 (기준 ≥ 1.42)">✓</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 2.27 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 9.0% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="36000" style="font-weight:bold">36,000원</td>
+          <td data-val="-7.81" style="color:#2980b9;font-weight:bold">▼7.81%</td>
+          <td data-val="5657427">5,657,427</td>
+          <td data-val="2.27" style="color:#e74c3c;font-weight:bold">2.27<br><small>매수우위</small></td>
+          <td data-val="14432" style="color:#27ae60" title="매수 25,775 / 매도 11,343">+14,432</td>
+          <td data-val="7.94" style="color:#f39c12">7.9%</td>
+          <td data-val="6.46" style="color:#e0e0e0">6.5%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="7.59" style="color:#e0e0e0">7.6%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="9.77" style="color:#e0e0e0">9.8%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="24.23" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+24.2%</td><td data-val="5.86" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.9%</td><td data-val="29.96" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+30.0%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 키움증권 > 미래에셋 > NH투자증권 > 삼  성 > 한국투자증권<br>
+            <span class="label">매도상위</span> 키움증권 > NH투자증권 > 삼  성 > 미래에셋 > 한국투자증권<br>
+            <span class="label">외국계 매수</span> 없음
+            <br>
+            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
+          </td>
+        </tr>
+        <tr data-price="98800" data-vol="130401" data-flu="-1.98">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="003550">003550</td>
           <td class="name" data-val="LG">LG</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="4">4점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.01% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.49% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.09%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.36 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.88 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 11.3% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="99700" style="font-weight:bold">99,700원</td>
-          <td data-val="-1.09" style="color:#2980b9;font-weight:bold">▼1.09%</td>
-          <td data-val="114976">114,976</td>
-          <td data-val="0.88" style="color:#27ae60;font-weight:bold">0.88<br><small>매도우위</small></td>
-          <td data-val="-81" style="color:#e74c3c" title="매수 597 / 매도 678">-81</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.01% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.49% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.98%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.40 (기준 ≥ 1.42)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.53 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 12.1% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="98800" style="font-weight:bold">98,800원</td>
+          <td data-val="-1.98" style="color:#2980b9;font-weight:bold">▼1.98%</td>
+          <td data-val="130401">130,401</td>
+          <td data-val="0.53" style="color:#27ae60;font-weight:bold">0.53<br><small>매도우위</small></td>
+          <td data-val="-416" style="color:#e74c3c" title="매수 475 / 매도 891">-416</td>
           <td data-val="8.27" style="color:#f39c12">8.3%</td>
           <td data-val="6.08" style="color:#e0e0e0">6.1%<br><small style="color:#888">2026-12-15</small></td>
           <td data-val="10.06" style="color:#e74c3c">10.1%<br><small style="color:#888">2026-12-14</small></td>
@@ -568,51 +464,155 @@
           <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="4.81" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+4.8%</td><td data-val="4.88" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.9%</td><td data-val="11.23" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+11.2%</td>
           <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
           <td class="detail">
-            <span class="label">매수상위</span> 씨티그룹 > 대  신 > NH투자증권 > JP모간서울 > 삼  성<br>
+            <span class="label">매수상위</span> 씨티그룹 > 대  신 > NH투자증권 > 삼  성 > JP모간서울<br>
             <span class="label">매도상위</span> 삼  성 > NH투자증권 > KB증권 > 신한투자증권 > 한국투자증권<br>
             <span class="label">외국계 매수</span> JP모간서울, 씨티그룹
             <br>
             <span class="reason">일반매수: 외국계 2개 순매수 → ['JP모간서울', '씨티그룹']</span>
           </td>
         </tr>
-        <tr data-price="30700" data-vol="1657612" data-flu="0.66">
+        <tr data-price="68500" data-vol="139993" data-flu="0.0">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="003490">003490</td>
-          <td class="name" data-val="대한항공">대한항공</td>
+          <td class="code" data-val="011790">011790</td>
+          <td class="name" data-val="SKC">SKC</td>
           <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="3">3점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.64% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.14% (기준 ≥ +0.3%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="현재가-시가 +1.15%">✓</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.45 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 4.46 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 6.5% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="30700" style="font-weight:bold">30,700원</td>
-          <td data-val="0.66" style="color:#c0392b;font-weight:bold">▲0.66%</td>
-          <td data-val="1657612">1,657,612</td>
-          <td data-val="4.46" style="color:#e74c3c;font-weight:bold">4.46<br><small>매수우위</small></td>
-          <td data-val="44917" style="color:#27ae60" title="매수 57,912 / 매도 12,995">+44,917</td>
-          <td data-val="1.08" style="color:#27ae60">1.1%</td>
-          <td data-val="0.31" style="color:#e0e0e0">0.3%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="0.19" style="color:#e0e0e0">0.2%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="2.73" style="color:#e0e0e0">2.7%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-1.71" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-1.7%</td><td data-val="4.6" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.6%</td><td data-val="-9.46" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-9.5%</td>
-          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
+          <td class="score" data-val="4">4점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.75% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.88% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +1.03%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.68 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.54 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 11.4% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="68500" style="font-weight:bold">68,500원</td>
+          <td data-val="0.0" style="color:#555;font-weight:bold">─0.00%</td>
+          <td data-val="139993">139,993</td>
+          <td data-val="1.54" style="color:#e74c3c;font-weight:bold">1.54<br><small>매수우위</small></td>
+          <td data-val="1044" style="color:#27ae60" title="매수 2,969 / 매도 1,925">+1,044</td>
+          <td data-val="5.7" style="color:#f39c12">5.7%</td>
+          <td data-val="8.75" style="color:#e0e0e0">8.8%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="5.03" style="color:#e0e0e0">5.0%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="3.32" style="color:#e0e0e0">3.3%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-1.76" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-1.8%</td><td data-val="6.85" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.8%</td><td data-val="-8.16" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-8.2%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
           <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > 미래에셋 > 삼  성 > 모건스탠리 > 메릴린치<br>
-            <span class="label">매도상위</span> JP모간서울 > 키움증권 > 삼  성 > 한국투자증권 > 미래에셋<br>
-            <span class="label">외국계 매수</span> 모건스탠리, 메릴린치
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
-            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=033) — 개인 과열</span>
+            <span class="label">매수상위</span> NH투자증권 > 키움증권 > 신한투자증권 > 삼  성 > 한국투자증권<br>
+            <span class="label">매도상위</span> 키움증권 > 신한투자증권 > NH투자증권 > 유안타 > 미래에셋<br>
+            <span class="label">외국계 매수</span> 없음
+            <br>
+            <span class="reason">일반매수: 키움 매도 상위(매도 1위=050), 매수 1위=012 — 개인 물량을 타 창구가 흡수 (외국계 이탈 없음)</span>
           </td>
         </tr>
-        <tr data-price="191500" data-vol="249283" data-flu="1.65">
+        <tr data-price="29425" data-vol="259126" data-flu="-2.24">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="004020">004020</td>
+          <td class="name" data-val="현대제철">현대제철</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="4">4점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.72% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.33% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.59%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.43 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 5.66 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 8.4% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="29425" style="font-weight:bold">29,425원</td>
+          <td data-val="-2.24" style="color:#2980b9;font-weight:bold">▼2.24%</td>
+          <td data-val="259126">259,126</td>
+          <td data-val="5.66" style="color:#e74c3c;font-weight:bold">5.66<br><small>매수우위</small></td>
+          <td data-val="11849" style="color:#27ae60" title="매수 14,390 / 매도 2,541">+11,849</td>
+          <td data-val="4.21" style="color:#27ae60">4.2%</td>
+          <td data-val="7.1" style="color:#e0e0e0">7.1%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="3.55" style="color:#e0e0e0">3.5%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="1.98" style="color:#e0e0e0">2.0%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="5.63" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+5.6%</td><td data-val="5.42" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.4%</td><td data-val="0.99" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+1.0%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 키움증권 > NH투자증권 > 삼  성 > 씨티그룹 > 한  화<br>
+            <span class="label">매도상위</span> 키움증권 > 삼  성 > NH투자증권 > JP모간서울 > 미래에셋<br>
+            <span class="label">외국계 매수</span> 씨티그룹
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
+            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
+          </td>
+        </tr>
+        <tr data-price="21250" data-vol="477259" data-flu="0.47">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="323410">323410</td>
+          <td class="name" data-val="카카오뱅크">카카오뱅크</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="3">3점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.69% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.70% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +0.47%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.29 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.04 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 10.0% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="21250" style="font-weight:bold">21,250원</td>
+          <td data-val="0.47" style="color:#c0392b;font-weight:bold">▲0.47%</td>
+          <td data-val="477259">477,259</td>
+          <td data-val="1.04" style="color:#e74c3c;font-weight:bold">1.04<br><small>매수우위</small></td>
+          <td data-val="665" style="color:#27ae60" title="매수 18,225 / 매도 17,560">+665</td>
+          <td data-val="9.14" style="color:#f39c12">9.1%</td>
+          <td data-val="9.23" style="color:#e0e0e0">9.2%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="9.74" style="color:#e0e0e0">9.7%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="8.46" style="color:#e0e0e0">8.5%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-3.88" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-3.9%</td><td data-val="4.16" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.2%</td><td data-val="-4.72" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-4.7%</td>
+          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
+          <td class="detail">
+            <span class="label">매수상위</span> BNP파리바 > 키움증권 > 미래에셋 > 리딩투자 > NH투자증권<br>
+            <span class="label">매도상위</span> 키움증권 > 한국투자증권 > NH투자증권 > 삼  성 > 골드만삭스<br>
+            <span class="label">외국계 매수</span> BNP파리바
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 골드만삭스<br>
+            <span class="reason">매수금지: 키움 매도 상위, 외국계 균형 불리 (매수 1 / 매도 1)</span>
+          </td>
+        </tr>
+        <tr data-price="70900" data-vol="75179" data-flu="-2.21">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="000120">000120</td>
+          <td class="name" data-val="CJ대한통운">CJ대한통운</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="3">3점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.17% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.00% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.21%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 1.09 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 8.54 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 6.3% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="70900" style="font-weight:bold">70,900원</td>
+          <td data-val="-2.21" style="color:#2980b9;font-weight:bold">▼2.21%</td>
+          <td data-val="75179">75,179</td>
+          <td data-val="8.54" style="color:#e74c3c;font-weight:bold">8.54<br><small>매수우위</small></td>
+          <td data-val="3523" style="color:#27ae60" title="매수 3,990 / 매도 467">+3,523</td>
+          <td data-val="3.91" style="color:#27ae60">3.9%</td>
+          <td data-val="3.33" style="color:#e0e0e0">3.3%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="3.48" style="color:#e0e0e0">3.5%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="4.93" style="color:#e0e0e0">4.9%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="1.71" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#2ecc71">+1.7%</td><td data-val="3.28" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">3.3%</td><td data-val="0.15" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+0.1%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 키움증권 > 한국투자증권 > 메리츠 > 신한투자증권 > 하나증권<br>
+            <span class="label">매도상위</span> 키움증권 > NH투자증권 > 신한투자증권 > 한국투자증권 > JP모간서울<br>
+            <span class="label">외국계 매수</span> 없음
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
+            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
+          </td>
+        </tr>
+        <tr data-price="68300" data-vol="106683" data-flu="-3.12">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="139480">139480</td>
+          <td class="name" data-val="이마트">이마트</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="3">3점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.02% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.00% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -3.12%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.53 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 9.43 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 10.9% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="68300" style="font-weight:bold">68,300원</td>
+          <td data-val="-3.12" style="color:#2980b9;font-weight:bold">▼3.12%</td>
+          <td data-val="106683">106,683</td>
+          <td data-val="9.43" style="color:#e74c3c;font-weight:bold">9.43<br><small>매수우위</small></td>
+          <td data-val="6971" style="color:#27ae60" title="매수 7,798 / 매도 827">+6,971</td>
+          <td data-val="5.78" style="color:#f39c12">5.8%</td>
+          <td data-val="6.42" style="color:#e0e0e0">6.4%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="7.84" style="color:#e0e0e0">7.8%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="3.09" style="color:#e0e0e0">3.1%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="4.71" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+4.7%</td><td data-val="4.19" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.2%</td><td data-val="4.35" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+4.3%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 키움증권 > NH투자증권 > 미래에셋 > KB증권 > 모건스탠리<br>
+            <span class="label">매도상위</span> 키움증권 > NH투자증권 > 삼  성 > JP모간서울 > 신한투자증권<br>
+            <span class="label">외국계 매수</span> 모건스탠리
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
+            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
+          </td>
+        </tr>
+        <tr data-price="189500" data-vol="261497" data-flu="0.58">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="010060">010060</td>
           <td class="name" data-val="OCI홀딩스">OCI홀딩스</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="3">3점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.19% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.00% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +1.75%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 1.24 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 2.99 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 8.9% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="191500" style="font-weight:bold">191,500원</td>
-          <td data-val="1.65" style="color:#c0392b;font-weight:bold">▲1.65%</td>
-          <td data-val="249283">249,283</td>
-          <td data-val="2.99" style="color:#e74c3c;font-weight:bold">2.99<br><small>매수우위</small></td>
-          <td data-val="592" style="color:#27ae60" title="매수 890 / 매도 298">+592</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.19% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.00% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +0.69%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 1.30 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 3.24 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 9.9% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="189500" style="font-weight:bold">189,500원</td>
+          <td data-val="0.58" style="color:#c0392b;font-weight:bold">▲0.58%</td>
+          <td data-val="261497">261,497</td>
+          <td data-val="3.24" style="color:#e74c3c;font-weight:bold">3.24<br><small>매수우위</small></td>
+          <td data-val="343" style="color:#27ae60" title="매수 496 / 매도 153">+343</td>
           <td data-val="6.74" style="color:#f39c12">6.7%</td>
           <td data-val="6.83" style="color:#e0e0e0">6.8%<br><small style="color:#888">2026-12-15</small></td>
           <td data-val="5.5" style="color:#e0e0e0">5.5%<br><small style="color:#888">2026-12-14</small></td>
@@ -627,44 +627,122 @@
             <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
           </td>
         </tr>
-        <tr data-price="657000" data-vol="119393" data-flu="-2.67">
+        <tr data-price="549000" data-vol="161956" data-flu="-1.08">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="012450">012450</td>
-          <td class="name" data-val="한화에어로스페이스">한화에어로스페이스</td>
+          <td class="code" data-val="034730">034730</td>
+          <td class="name" data-val="SK">SK</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="3">3점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.44% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.48% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.20%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.88 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.99 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 14.7% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="657000" style="font-weight:bold">657,000원</td>
-          <td data-val="-2.67" style="color:#2980b9;font-weight:bold">▼2.67%</td>
-          <td data-val="119393">119,393</td>
-          <td data-val="0.99" style="color:#27ae60;font-weight:bold">0.99<br><small>매도우위</small></td>
-          <td data-val="-10" style="color:#e74c3c" title="매수 809 / 매도 819">-10</td>
-          <td data-val="7.71" style="color:#f39c12">7.7%</td>
-          <td data-val="6.42" style="color:#e0e0e0">6.4%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="9.94" style="color:#e0e0e0">9.9%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="6.78" style="color:#e0e0e0">6.8%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="0.3" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#2ecc71">+0.3%</td><td data-val="5.64" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.6%</td><td data-val="3.07" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+3.1%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.61% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.08% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -0.18%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.70 (기준 ≥ 1.42)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.92 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 15.1% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="549000" style="font-weight:bold">549,000원</td>
+          <td data-val="-1.08" style="color:#2980b9;font-weight:bold">▼1.08%</td>
+          <td data-val="161956">161,956</td>
+          <td data-val="0.92" style="color:#27ae60;font-weight:bold">0.92<br><small>매도우위</small></td>
+          <td data-val="-96" style="color:#e74c3c" title="매수 1,172 / 매도 1,268">-96</td>
+          <td data-val="7.46" style="color:#f39c12">7.5%</td>
+          <td data-val="8.29" style="color:#e0e0e0">8.3%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="8.95" style="color:#e0e0e0">8.9%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="5.14" style="color:#e0e0e0">5.1%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="5.57" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+5.6%</td><td data-val="6.91" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.9%</td><td data-val="13.81" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+13.8%</td>
+          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
           <td class="detail">
-            <span class="label">매수상위</span> 모건스탠리 > 삼  성 > 골드만삭스 > JP모간서울 > 신한투자증권<br>
-            <span class="label">매도상위</span> 삼  성 > 모건스탠리 > 씨티그룹 > 다올투자증권 > BNP파리바<br>
-            <span class="label">외국계 매수</span> JP모간서울, 모건스탠리, 골드만삭스
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 모건스탠리, 씨티그룹, BNP파리바<br>
-            <span class="reason">일반매수: 외국계 매수(3) >= 매도(3)</span>
+            <span class="label">매수상위</span> 삼  성 > 신한투자증권 > 다올투자증권 > KB증권 > JP모간서울<br>
+            <span class="label">매도상위</span> 메릴린치 > 씨티그룹 > 신한투자증권 > 모건스탠리 > 유비에스증권<br>
+            <span class="label">외국계 매수</span> JP모간서울
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 모건스탠리, 씨티그룹, 유비에스증권, 메릴린치<br>
+            <span class="reason">매수금지: 외국계 매수(1) < 매도(4)</span>
           </td>
         </tr>
-        <tr data-price="114600" data-vol="15579" data-flu="-2.05">
+        <tr data-price="89500" data-vol="470869" data-flu="-7.83">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="010950">010950</td>
+          <td class="name" data-val="S-Oil">S-Oil</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="3">3점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.06% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.51% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -7.45%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.39 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 6.08 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 15.9% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="89500" style="font-weight:bold">89,500원</td>
+          <td data-val="-7.83" style="color:#2980b9;font-weight:bold">▼7.83%</td>
+          <td data-val="470869">470,869</td>
+          <td data-val="6.08" style="color:#e74c3c;font-weight:bold">6.08<br><small>매수우위</small></td>
+          <td data-val="10100" style="color:#27ae60" title="매수 12,088 / 매도 1,988">+10,100</td>
+          <td data-val="6.87" style="color:#f39c12">6.9%</td>
+          <td data-val="7.62" style="color:#e0e0e0">7.6%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="6.83" style="color:#e0e0e0">6.8%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="6.17" style="color:#e0e0e0">6.2%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-2.59" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-2.6%</td><td data-val="4.81" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.8%</td><td data-val="-12.15" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-12.2%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 키움증권 > NH투자증권 > 한국투자증권 > 미래에셋 > 신한투자증권<br>
+            <span class="label">매도상위</span> 키움증권 > 삼  성 > CIMB > 골드만삭스 > JP모간서울<br>
+            <span class="label">외국계 매수</span> 없음
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 골드만삭스, CIMB<br>
+            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
+          </td>
+        </tr>
+        <tr data-price="245000" data-vol="160614" data-flu="0.41">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="032830">032830</td>
+          <td class="name" data-val="삼성생명">삼성생명</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="3">3점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.01% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.23% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +1.87%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.41 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 3.98 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 17.7% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="245000" style="font-weight:bold">245,000원</td>
+          <td data-val="0.41" style="color:#c0392b;font-weight:bold">▲0.41%</td>
+          <td data-val="160614">160,614</td>
+          <td data-val="3.98" style="color:#e74c3c;font-weight:bold">3.98<br><small>매수우위</small></td>
+          <td data-val="2408" style="color:#27ae60" title="매수 3,217 / 매도 809">+2,408</td>
+          <td data-val="7.92" style="color:#f39c12">7.9%</td>
+          <td data-val="9.17" style="color:#e0e0e0">9.2%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="7.47" style="color:#e0e0e0">7.5%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="7.11" style="color:#e0e0e0">7.1%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-5.02" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-5.0%</td><td data-val="6.56" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.6%</td><td data-val="-4.69" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-4.7%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 맥쿼리증권 > NH투자증권 > 신한투자증권 > 유비에스증권 > 모건스탠리<br>
+            <span class="label">매도상위</span> NH투자증권 > 한국투자증권 > 삼  성 > JP모간서울 > 골드만삭스<br>
+            <span class="label">외국계 매수</span> 맥쿼리증권, 모건스탠리, 유비에스증권
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 골드만삭스<br>
+            <span class="reason">일반매수: 외국계 매수(3) >= 매도(2)</span>
+          </td>
+        </tr>
+        <tr data-price="91100" data-vol="64615" data-flu="5.07">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="006650">006650</td>
+          <td class="name" data-val="대한유화">대한유화</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="3">3점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.18% (기준 ≥ +0.5%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="시가 갭 +1.16% (기준 ≥ +0.3%)">✓</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +4.11%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래량비 3.55 (기준 ≥ 1.42)">✓</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 3.34 (기준 < 1.0)">✗</td><td data-val="0" style="color:#e74c3c" title="BB 여유 -0.6% (상단×0.97 이하)">✗</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
+          <td data-val="91100" style="font-weight:bold">91,100원</td>
+          <td data-val="5.07" style="color:#c0392b;font-weight:bold">▲5.07%</td>
+          <td data-val="64615">64,615</td>
+          <td data-val="3.34" style="color:#e74c3c;font-weight:bold">3.34<br><small>매수우위</small></td>
+          <td data-val="239" style="color:#27ae60" title="매수 341 / 매도 102">+239</td>
+          <td data-val="0.0" style="color:#27ae60">0.0%</td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
+          <td data-val="0.0" style="color:#e0e0e0">0.0%<br><small style="color:#888">─</small></td>
+          <td data-val="476.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">476일</td><td data-val="3.18" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+3.2%</td><td data-val="5.68" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.7%</td><td data-val="-5.57" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-5.6%</td>
+          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 신한투자증권 > 키움증권 > 미래에셋 > 모건스탠리 > NH투자증권<br>
+            <span class="label">매도상위</span> 키움증권 > 신한투자증권 > 삼  성 > 미래에셋 > JP모간서울<br>
+            <span class="label">외국계 매수</span> 모건스탠리
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
+            <span class="reason">매수금지: 키움 매도 상위, 외국계 균형 불리 (매수 1 / 매도 1)</span>
+          </td>
+        </tr>
+        <tr data-price="114200" data-vol="16651" data-flu="-2.39">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="003030">003030</td>
           <td class="name" data-val="세아제강지주">세아제강지주</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="3">3점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.47% (기준 ≥ +0.5%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="시가 갭 +1.56% (기준 ≥ +0.3%)">✓</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.05%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.80 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 5.89 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 13.7% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="114600" style="font-weight:bold">114,600원</td>
-          <td data-val="-2.05" style="color:#2980b9;font-weight:bold">▼2.05%</td>
-          <td data-val="15579">15,579</td>
-          <td data-val="5.89" style="color:#e74c3c;font-weight:bold">5.89<br><small>매수우위</small></td>
-          <td data-val="318" style="color:#27ae60" title="매수 383 / 매도 65">+318</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.47% (기준 ≥ +0.5%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="시가 갭 +1.56% (기준 ≥ +0.3%)">✓</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.39%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.86 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 5.95 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 14.0% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="114200" style="font-weight:bold">114,200원</td>
+          <td data-val="-2.39" style="color:#2980b9;font-weight:bold">▼2.39%</td>
+          <td data-val="16651">16,651</td>
+          <td data-val="5.95" style="color:#e74c3c;font-weight:bold">5.95<br><small>매수우위</small></td>
+          <td data-val="327" style="color:#27ae60" title="매수 393 / 매도 66">+327</td>
           <td data-val="2.67" style="color:#27ae60">2.7%</td>
           <td data-val="3.74" style="color:#e0e0e0">3.7%<br><small style="color:#888">2026-12-15</small></td>
           <td data-val="0.79" style="color:#e0e0e0">0.8%<br><small style="color:#888">2026-12-14</small></td>
@@ -672,51 +750,51 @@
           <td data-val="476.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">476일</td><td data-val="3.96" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+4.0%</td><td data-val="7.54" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">7.5%</td><td data-val="11.04" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+11.0%</td>
           <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
           <td class="detail">
-            <span class="label">매수상위</span> NH투자증권 > 신한투자증권 > 모건스탠리 > 다올투자증권 > 골드만삭스<br>
-            <span class="label">매도상위</span> NH투자증권 > 미래에셋 > 신한투자증권 > 다올투자증권 > JP모간서울<br>
+            <span class="label">매수상위</span> NH투자증권 > 신한투자증권 > 모건스탠리 > 골드만삭스 > 다올투자증권<br>
+            <span class="label">매도상위</span> NH투자증권 > 미래에셋 > 신한투자증권 > JP모간서울 > 다올투자증권<br>
             <span class="label">외국계 매수</span> 모건스탠리, 골드만삭스
             &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
             <span class="reason">일반매수: 외국계 매수(2) >= 매도(1)</span>
           </td>
         </tr>
-        <tr data-price="68600" data-vol="94669" data-flu="-2.7">
+        <tr data-price="40000" data-vol="164236" data-flu="-1.48">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="139480">139480</td>
-          <td class="name" data-val="이마트">이마트</td>
+          <td class="code" data-val="071970">071970</td>
+          <td class="name" data-val="HD현대마린엔진">HD현대마린엔진</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="3">3점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.02% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.00% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.70%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.47 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 3.89 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 10.6% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="68600" style="font-weight:bold">68,600원</td>
-          <td data-val="-2.7" style="color:#2980b9;font-weight:bold">▼2.70%</td>
-          <td data-val="94669">94,669</td>
-          <td data-val="3.89" style="color:#e74c3c;font-weight:bold">3.89<br><small>매수우위</small></td>
-          <td data-val="2646" style="color:#27ae60" title="매수 3,561 / 매도 915">+2,646</td>
-          <td data-val="5.78" style="color:#f39c12">5.8%</td>
-          <td data-val="6.42" style="color:#e0e0e0">6.4%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="7.84" style="color:#e0e0e0">7.8%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="3.09" style="color:#e0e0e0">3.1%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="4.71" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+4.7%</td><td data-val="4.19" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.2%</td><td data-val="4.35" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+4.3%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.32% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.61% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.36%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.68 (기준 ≥ 1.42)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.45 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 8.4% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="40000" style="font-weight:bold">40,000원</td>
+          <td data-val="-1.48" style="color:#2980b9;font-weight:bold">▼1.48%</td>
+          <td data-val="164236">164,236</td>
+          <td data-val="0.45" style="color:#27ae60;font-weight:bold">0.45<br><small>매도우위</small></td>
+          <td data-val="-737" style="color:#e74c3c" title="매수 603 / 매도 1,340">-737</td>
+          <td data-val="8.26" style="color:#f39c12">8.3%</td>
+          <td data-val="6.17" style="color:#e0e0e0">6.2%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="6.77" style="color:#e0e0e0">6.8%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="11.84" style="color:#e74c3c">11.8%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="12.59" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+12.6%</td><td data-val="6.19" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.2%</td><td data-val="7.82" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+7.8%</td>
+          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
           <td class="detail">
-            <span class="label">매수상위</span> NH투자증권 > 키움증권 > 삼  성 > 미래에셋 > KB증권<br>
-            <span class="label">매도상위</span> 키움증권 > NH투자증권 > 한국투자증권 > 삼  성 > 신한투자증권<br>
-            <span class="label">외국계 매수</span> 없음
-            <br>
-            <span class="reason">일반매수: 키움 매도 상위(매도 1위=050), 매수 1위=012 — 개인 물량을 타 창구가 흡수 (외국계 이탈 없음)</span>
+            <span class="label">매수상위</span> 키움증권 > 신한투자증권 > 디에스투자증권 > 모건스탠리 > LS증권<br>
+            <span class="label">매도상위</span> 신한투자증권 > 한국투자증권 > 모건스탠리 > JP모간서울 > NH투자증권<br>
+            <span class="label">외국계 매수</span> 모건스탠리
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 모건스탠리<br>
+            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=002) — 개인 과열</span>
           </td>
         </tr>
-        <tr data-price="35950" data-vol="99716" data-flu="-1.24">
+        <tr data-price="35800" data-vol="110281" data-flu="-1.65">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="036460">036460</td>
           <td class="name" data-val="한국가스공사">한국가스공사</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="3">3점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.17% (기준 ≥ +0.5%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="시가 갭 +0.41% (기준 ≥ +0.3%)">✓</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.37%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.24 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 3.18 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 5.7% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="35950" style="font-weight:bold">35,950원</td>
-          <td data-val="-1.24" style="color:#2980b9;font-weight:bold">▼1.24%</td>
-          <td data-val="99716">99,716</td>
-          <td data-val="3.18" style="color:#e74c3c;font-weight:bold">3.18<br><small>매수우위</small></td>
-          <td data-val="4559" style="color:#27ae60" title="매수 6,653 / 매도 2,094">+4,559</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.17% (기준 ≥ +0.5%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="시가 갭 +0.41% (기준 ≥ +0.3%)">✓</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.78%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.27 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 6.12 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 6.1% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="35800" style="font-weight:bold">35,800원</td>
+          <td data-val="-1.65" style="color:#2980b9;font-weight:bold">▼1.65%</td>
+          <td data-val="110281">110,281</td>
+          <td data-val="6.12" style="color:#e74c3c;font-weight:bold">6.12<br><small>매수우위</small></td>
+          <td data-val="6176" style="color:#27ae60" title="매수 7,383 / 매도 1,207">+6,176</td>
           <td data-val="2.52" style="color:#27ae60">2.5%</td>
           <td data-val="3.83" style="color:#e0e0e0">3.8%<br><small style="color:#888">2026-12-15</small></td>
           <td data-val="1.6" style="color:#e0e0e0">1.6%<br><small style="color:#888">2026-12-14</small></td>
@@ -731,122 +809,174 @@
             <span class="reason">일반매수: 외국계 1개 순매수 → ['메릴린치']</span>
           </td>
         </tr>
-        <tr data-price="70900" data-vol="65260" data-flu="-2.21">
+        <tr data-price="38550" data-vol="697799" data-flu="5.18">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="000120">000120</td>
-          <td class="name" data-val="CJ대한통운">CJ대한통운</td>
+          <td class="code" data-val="001450">001450</td>
+          <td class="name" data-val="현대해상">현대해상</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="3">3점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.17% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.00% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.21%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.94 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 10.34 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 6.3% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="70900" style="font-weight:bold">70,900원</td>
-          <td data-val="-2.21" style="color:#2980b9;font-weight:bold">▼2.21%</td>
-          <td data-val="65260">65,260</td>
-          <td data-val="10.34" style="color:#e74c3c;font-weight:bold">10.34<br><small>매수우위</small></td>
-          <td data-val="3848" style="color:#27ae60" title="매수 4,260 / 매도 412">+3,848</td>
-          <td data-val="3.91" style="color:#27ae60">3.9%</td>
-          <td data-val="3.33" style="color:#e0e0e0">3.3%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="3.48" style="color:#e0e0e0">3.5%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="4.93" style="color:#e0e0e0">4.9%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="1.71" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#2ecc71">+1.7%</td><td data-val="3.28" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">3.3%</td><td data-val="0.15" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+0.1%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > 한국투자증권 > 메리츠 > 신한투자증권 > 하나증권<br>
-            <span class="label">매도상위</span> 키움증권 > NH투자증권 > 신한투자증권 > JP모간서울 > 모건스탠리<br>
-            <span class="label">외국계 매수</span> 없음
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 모건스탠리<br>
-            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
-          </td>
-        </tr>
-        <tr data-price="89500" data-vol="435898" data-flu="-7.83">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="010950">010950</td>
-          <td class="name" data-val="S-Oil">S-Oil</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="3">3점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.06% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.51% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -7.45%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.36 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 8.18 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 15.9% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="매도 1위 = 키움(050)/미래에셋(005)">✓</td>
-          <td data-val="89500" style="font-weight:bold">89,500원</td>
-          <td data-val="-7.83" style="color:#2980b9;font-weight:bold">▼7.83%</td>
-          <td data-val="435898">435,898</td>
-          <td data-val="8.18" style="color:#e74c3c;font-weight:bold">8.18<br><small>매수우위</small></td>
-          <td data-val="9343" style="color:#27ae60" title="매수 10,644 / 매도 1,301">+9,343</td>
-          <td data-val="6.87" style="color:#f39c12">6.9%</td>
-          <td data-val="7.62" style="color:#e0e0e0">7.6%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="6.83" style="color:#e0e0e0">6.8%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="6.17" style="color:#e0e0e0">6.2%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-2.59" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-2.6%</td><td data-val="4.81" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.8%</td><td data-val="-12.15" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-12.2%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > NH투자증권 > 미래에셋 > 한국투자증권 > 신한투자증권<br>
-            <span class="label">매도상위</span> 키움증권 > 삼  성 > CIMB > JP모간서울 > 골드만삭스<br>
-            <span class="label">외국계 매수</span> 없음
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 골드만삭스, CIMB<br>
-            <span class="reason">일반매수: 키움(050) 매수·매도 동시 1위</span>
-          </td>
-        </tr>
-        <tr data-price="552000" data-vol="146123" data-flu="-0.54">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="034730">034730</td>
-          <td class="name" data-val="SK">SK</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="3">3점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.61% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.08% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +0.36%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.63 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.44 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 14.7% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="552000" style="font-weight:bold">552,000원</td>
-          <td data-val="-0.54" style="color:#2980b9;font-weight:bold">▼0.54%</td>
-          <td data-val="146123">146,123</td>
-          <td data-val="0.44" style="color:#27ae60;font-weight:bold">0.44<br><small>매도우위</small></td>
-          <td data-val="-1142" style="color:#e74c3c" title="매수 914 / 매도 2,056">-1,142</td>
-          <td data-val="7.46" style="color:#f39c12">7.5%</td>
-          <td data-val="8.29" style="color:#e0e0e0">8.3%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="8.95" style="color:#e0e0e0">8.9%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="5.14" style="color:#e0e0e0">5.1%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="5.57" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+5.6%</td><td data-val="6.91" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.9%</td><td data-val="13.81" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+13.8%</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.08% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.41% (기준 ≥ +0.3%)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="현재가-시가 +5.18%">✓</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 1.04 (기준 ≥ 1.42)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.84 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 3.7% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="38550" style="font-weight:bold">38,550원</td>
+          <td data-val="5.18" style="color:#c0392b;font-weight:bold">▲5.18%</td>
+          <td data-val="697799">697,799</td>
+          <td data-val="0.84" style="color:#27ae60;font-weight:bold">0.84<br><small>매도우위</small></td>
+          <td data-val="-393" style="color:#e74c3c" title="매수 2,104 / 매도 2,497">-393</td>
+          <td data-val="8.56" style="color:#f39c12">8.6%</td>
+          <td data-val="5.28" style="color:#e0e0e0">5.3%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="7.94" style="color:#e0e0e0">7.9%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="12.46" style="color:#e74c3c">12.5%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="3.05" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+3.0%</td><td data-val="4.23" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.2%</td><td data-val="-3.36" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-3.4%</td>
           <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
           <td class="detail">
-            <span class="label">매수상위</span> 삼  성 > 신한투자증권 > 키움증권 > 다올투자증권 > KB증권<br>
-            <span class="label">매도상위</span> 메릴린치 > 씨티그룹 > 신한투자증권 > 모건스탠리 > JP모간서울<br>
+            <span class="label">매수상위</span> 한국투자증권 > 한  화 > 삼  성 > 신한투자증권 > NH투자증권<br>
+            <span class="label">매도상위</span> 신한투자증권 > 메리츠 > JP모간서울 > 골드만삭스 > 메릴린치<br>
             <span class="label">외국계 매수</span> 없음
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 모건스탠리, 씨티그룹, 메릴린치<br>
-            <span class="reason">매수금지: 외국계 매도 4개 단독 이탈 → ['JP모간서울', '모건스탠리', '씨티그룹', '메릴린치']</span>
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 메릴린치, 골드만삭스<br>
+            <span class="reason">매수금지: 외국계 매도 3개 단독 이탈 → ['JP모간서울', '메릴린치', '골드만삭스']</span>
           </td>
         </tr>
-        <tr data-price="246000" data-vol="146767" data-flu="0.82">
+        <tr data-price="148900" data-vol="192686" data-flu="-2.87">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="032830">032830</td>
-          <td class="name" data-val="삼성생명">삼성생명</td>
+          <td class="code" data-val="267250">267250</td>
+          <td class="name" data-val="HD현대">HD현대</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="2">2점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.01% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.23% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +2.29%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.37 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.96 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 17.4% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="246000" style="font-weight:bold">246,000원</td>
-          <td data-val="0.82" style="color:#c0392b;font-weight:bold">▲0.82%</td>
-          <td data-val="146767">146,767</td>
-          <td data-val="1.96" style="color:#e74c3c;font-weight:bold">1.96<br><small>매수우위</small></td>
-          <td data-val="1451" style="color:#27ae60" title="매수 2,967 / 매도 1,516">+1,451</td>
-          <td data-val="7.92" style="color:#f39c12">7.9%</td>
-          <td data-val="9.17" style="color:#e0e0e0">9.2%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="7.47" style="color:#e0e0e0">7.5%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="7.11" style="color:#e0e0e0">7.1%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-5.02" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-5.0%</td><td data-val="6.56" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.6%</td><td data-val="-4.69" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-4.7%</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.46% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.39% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.87%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.65 (기준 ≥ 1.42)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.62 (기준 < 1.0)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 13.2% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="148900" style="font-weight:bold">148,900원</td>
+          <td data-val="-2.87" style="color:#2980b9;font-weight:bold">▼2.87%</td>
+          <td data-val="192686">192,686</td>
+          <td data-val="0.62" style="color:#27ae60;font-weight:bold">0.62<br><small>매도우위</small></td>
+          <td data-val="-176" style="color:#e74c3c" title="매수 284 / 매도 460">-176</td>
+          <td data-val="5.54" style="color:#f39c12">5.5%</td>
+          <td data-val="2.44" style="color:#e0e0e0">2.4%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="3.47" style="color:#e0e0e0">3.5%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="10.72" style="color:#e74c3c">10.7%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="15.75" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+15.8%</td><td data-val="6.2" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.2%</td><td data-val="25.39" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+25.4%</td>
           <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
           <td class="detail">
-            <span class="label">매수상위</span> 맥쿼리증권 > NH투자증권 > 신한투자증권 > 유비에스증권 > 삼  성<br>
-            <span class="label">매도상위</span> NH투자증권 > JP모간서울 > 삼  성 > 골드만삭스 > 모건스탠리<br>
-            <span class="label">외국계 매수</span> 맥쿼리증권, 유비에스증권
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 모건스탠리, 골드만삭스<br>
-            <span class="reason">매수금지: 외국계 매수(2) < 매도(3)</span>
+            <span class="label">매수상위</span> 키움증권 > 모건스탠리 > JP모간서울 > 메릴린치 > 유안타<br>
+            <span class="label">매도상위</span> KB증권 > 유비에스증권 > JP모간서울 > 삼  성 > 상상인증권<br>
+            <span class="label">외국계 매수</span> JP모간서울, 모건스탠리, 메릴린치
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 유비에스증권<br>
+            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=017) — 개인 과열</span>
           </td>
         </tr>
-        <tr data-price="68400" data-vol="250619" data-flu="-0.87">
+        <tr data-price="654000" data-vol="134508" data-flu="-3.11">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="012450">012450</td>
+          <td class="name" data-val="한화에어로스페이스">한화에어로스페이스</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="2">2점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.44% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.48% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.65%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.99 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.50 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 15.1% (상단×0.97 이하)">✓</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="654000" style="font-weight:bold">654,000원</td>
+          <td data-val="-3.11" style="color:#2980b9;font-weight:bold">▼3.11%</td>
+          <td data-val="134508">134,508</td>
+          <td data-val="1.5" style="color:#e74c3c;font-weight:bold">1.50<br><small>매수우위</small></td>
+          <td data-val="284" style="color:#27ae60" title="매수 852 / 매도 568">+284</td>
+          <td data-val="7.71" style="color:#f39c12">7.7%</td>
+          <td data-val="6.42" style="color:#e0e0e0">6.4%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="9.94" style="color:#e0e0e0">9.9%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="6.78" style="color:#e0e0e0">6.8%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="0.3" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#2ecc71">+0.3%</td><td data-val="5.64" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.6%</td><td data-val="3.07" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+3.1%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 모건스탠리 > 골드만삭스 > 키움증권 > 삼  성 > JP모간서울<br>
+            <span class="label">매도상위</span> 삼  성 > 모건스탠리 > 씨티그룹 > 메릴린치 > 다올투자증권<br>
+            <span class="label">외국계 매수</span> JP모간서울, 모건스탠리, 골드만삭스
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 모건스탠리, 씨티그룹, 메릴린치<br>
+            <span class="reason">일반매수: 외국계 매수(3) >= 매도(3)</span>
+          </td>
+        </tr>
+        <tr data-price="30550" data-vol="1865808" data-flu="0.16">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="003490">003490</td>
+          <td class="name" data-val="대한항공">대한항공</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="2">2점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.64% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.14% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +0.66%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.50 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 2.53 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 7.0% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="30550" style="font-weight:bold">30,550원</td>
+          <td data-val="0.16" style="color:#c0392b;font-weight:bold">▲0.16%</td>
+          <td data-val="1865808">1,865,808</td>
+          <td data-val="2.53" style="color:#e74c3c;font-weight:bold">2.53<br><small>매수우위</small></td>
+          <td data-val="21639" style="color:#27ae60" title="매수 35,811 / 매도 14,172">+21,639</td>
+          <td data-val="1.08" style="color:#27ae60">1.1%</td>
+          <td data-val="0.31" style="color:#e0e0e0">0.3%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="0.19" style="color:#e0e0e0">0.2%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="2.73" style="color:#e0e0e0">2.7%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-1.71" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-1.7%</td><td data-val="4.6" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.6%</td><td data-val="-9.46" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-9.5%</td>
+          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 키움증권 > 미래에셋 > 삼  성 > 모건스탠리 > 메릴린치<br>
+            <span class="label">매도상위</span> JP모간서울 > 키움증권 > 삼  성 > 한국투자증권 > 골드만삭스<br>
+            <span class="label">외국계 매수</span> 모건스탠리, 메릴린치
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 골드만삭스<br>
+            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=033) — 개인 과열</span>
+          </td>
+        </tr>
+        <tr data-price="64400" data-vol="70178" data-flu="-3.3">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="111770">111770</td>
+          <td class="name" data-val="영원무역">영원무역</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="2">2점</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.26% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.30% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -4.17%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.54 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 8.11 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 13.5% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="64400" style="font-weight:bold">64,400원</td>
+          <td data-val="-3.3" style="color:#2980b9;font-weight:bold">▼3.30%</td>
+          <td data-val="70178">70,178</td>
+          <td data-val="8.11" style="color:#e74c3c;font-weight:bold">8.11<br><small>매수우위</small></td>
+          <td data-val="3276" style="color:#27ae60" title="매수 3,737 / 매도 461">+3,276</td>
+          <td data-val="5.68" style="color:#f39c12">5.7%</td>
+          <td data-val="4.62" style="color:#e0e0e0">4.6%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="3.32" style="color:#e0e0e0">3.3%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="9.11" style="color:#e0e0e0">9.1%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-4.84" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-4.8%</td><td data-val="4.62" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.6%</td><td data-val="-11.09" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-11.1%</td>
+          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
+          <td class="detail">
+            <span class="label">매수상위</span> JP모간서울 > 삼  성 > 키움증권 > NH투자증권 > 신한투자증권<br>
+            <span class="label">매도상위</span> 메릴린치 > 모건스탠리 > NH투자증권 > 신한투자증권 > 키움증권<br>
+            <span class="label">외국계 매수</span> JP모간서울
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 모건스탠리, 메릴린치<br>
+            <span class="reason">매수금지: 외국계 매수(1) < 매도(2)</span>
+          </td>
+        </tr>
+        <tr data-price="245500" data-vol="27666" data-flu="-3.16">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="051900">051900</td>
+          <td class="name" data-val="LG생활건강">LG생활건강</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="2">2점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.35% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.20% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -3.16%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="최신 분봉 거래량 > 4봉 전">✓</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.86 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 2.26 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 5.4% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="245500" style="font-weight:bold">245,500원</td>
+          <td data-val="-3.16" style="color:#2980b9;font-weight:bold">▼3.16%</td>
+          <td data-val="27666">27,666</td>
+          <td data-val="2.26" style="color:#e74c3c;font-weight:bold">2.26<br><small>매수우위</small></td>
+          <td data-val="1226" style="color:#27ae60" title="매수 2,201 / 매도 975">+1,226</td>
+          <td data-val="8.41" style="color:#f39c12">8.4%</td>
+          <td data-val="7.03" style="color:#e0e0e0">7.0%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="14.94" style="color:#e74c3c">14.9%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="3.27" style="color:#e0e0e0">3.3%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="1.36" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#2ecc71">+1.4%</td><td data-val="3.64" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">3.6%</td><td data-val="0.15" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+0.1%</td>
+          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
+          <td class="detail">
+            <span class="label">매수상위</span> 키움증권 > 신한투자증권 > NH투자증권 > 모건스탠리 > JP모간서울<br>
+            <span class="label">매도상위</span> NH투자증권 > 키움증권 > 유  화 > 삼  성 > JP모간서울<br>
+            <span class="label">외국계 매수</span> JP모간서울, 모건스탠리
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
+            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=012) — 개인 과열</span>
+          </td>
+        </tr>
+        <tr data-price="67900" data-vol="275150" data-flu="-1.59">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="064350">064350</td>
           <td class="name" data-val="현대로템">현대로템</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="2">2점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.70% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.87% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -0.29%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.47 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.47 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 10.6% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="68400" style="font-weight:bold">68,400원</td>
-          <td data-val="-0.87" style="color:#2980b9;font-weight:bold">▼0.87%</td>
-          <td data-val="250619">250,619</td>
-          <td data-val="1.47" style="color:#e74c3c;font-weight:bold">1.47<br><small>매수우위</small></td>
-          <td data-val="931" style="color:#27ae60" title="매수 2,896 / 매도 1,965">+931</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.70% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.87% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.02%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.51 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.27 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 11.2% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="67900" style="font-weight:bold">67,900원</td>
+          <td data-val="-1.59" style="color:#2980b9;font-weight:bold">▼1.59%</td>
+          <td data-val="275150">275,150</td>
+          <td data-val="1.27" style="color:#e74c3c;font-weight:bold">1.27<br><small>매수우위</small></td>
+          <td data-val="405" style="color:#27ae60" title="매수 1,893 / 매도 1,488">+405</td>
           <td data-val="6.26" style="color:#f39c12">6.3%</td>
           <td data-val="4.65" style="color:#e0e0e0">4.7%<br><small style="color:#888">2026-12-15</small></td>
           <td data-val="3.78" style="color:#e0e0e0">3.8%<br><small style="color:#888">2026-12-14</small></td>
@@ -854,77 +984,25 @@
           <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="4.53" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+4.5%</td><td data-val="6.36" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.4%</td><td data-val="-1.46" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-1.5%</td>
           <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
           <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > NH투자증권 > 한국투자증권 > 신한투자증권 > JP모간서울<br>
+            <span class="label">매수상위</span> 키움증권 > NH투자증권 > 한국투자증권 > 신한투자증권 > 삼  성<br>
             <span class="label">매도상위</span> NH투자증권 > 모건스탠리 > 한국투자증권 > JP모간서울 > 키움증권<br>
-            <span class="label">외국계 매수</span> JP모간서울
+            <span class="label">외국계 매수</span> 없음
             &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 모건스탠리<br>
             <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=012) — 개인 과열</span>
           </td>
         </tr>
-        <tr data-price="51500" data-vol="62985" data-flu="0.39">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="011210">011210</td>
-          <td class="name" data-val="현대위아">현대위아</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="2">2점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.09% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.58% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +0.59%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.79 (기준 ≥ 1.31)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="호가 매수/매도 0.59 (기준 < 1.0)">✓</td><td data-val="0" style="color:#e74c3c" title="BB 여유 2.1% (상단×0.97 이하)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="51500" style="font-weight:bold">51,500원</td>
-          <td data-val="0.39" style="color:#c0392b;font-weight:bold">▲0.39%</td>
-          <td data-val="62985">62,985</td>
-          <td data-val="0.59" style="color:#27ae60;font-weight:bold">0.59<br><small>매도우위</small></td>
-          <td data-val="-5594" style="color:#e74c3c" title="매수 7,931 / 매도 13,525">-5,594</td>
-          <td data-val="3.84" style="color:#27ae60">3.8%</td>
-          <td data-val="4.64" style="color:#e0e0e0">4.6%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="2.71" style="color:#e0e0e0">2.7%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="4.16" style="color:#e0e0e0">4.2%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="2.32" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#2ecc71">+2.3%</td><td data-val="2.91" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">2.9%</td><td data-val="0.59" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+0.6%</td>
-          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 신한투자증권 > JP모간서울 > 신  영 > 삼  성 > 모건스탠리<br>
-            <span class="label">매도상위</span> 교  보 > LS증권 > 삼  성 > 메리츠 > 골드만삭스<br>
-            <span class="label">외국계 매수</span> JP모간서울, 모건스탠리
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 골드만삭스<br>
-            <span class="reason">일반매수: 외국계 매수(2) >= 매도(1)</span>
-          </td>
-        </tr>
-        <tr data-price="40200" data-vol="152288" data-flu="-0.99">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="071970">071970</td>
-          <td class="name" data-val="HD현대마린엔진">HD현대마린엔진</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="2">2점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.32% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.61% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -0.86%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.63 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 3.26 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 7.9% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="40200" style="font-weight:bold">40,200원</td>
-          <td data-val="-0.99" style="color:#2980b9;font-weight:bold">▼0.99%</td>
-          <td data-val="152288">152,288</td>
-          <td data-val="3.26" style="color:#e74c3c;font-weight:bold">3.26<br><small>매수우위</small></td>
-          <td data-val="1511" style="color:#27ae60" title="매수 2,180 / 매도 669">+1,511</td>
-          <td data-val="8.26" style="color:#f39c12">8.3%</td>
-          <td data-val="6.17" style="color:#e0e0e0">6.2%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="6.77" style="color:#e0e0e0">6.8%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="11.84" style="color:#e74c3c">11.8%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="12.59" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+12.6%</td><td data-val="6.19" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.2%</td><td data-val="7.82" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+7.8%</td>
-          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > 한국투자증권 > 디에스투자증권 > 모건스탠리 > LS증권<br>
-            <span class="label">매도상위</span> 신한투자증권 > 한국투자증권 > 모건스탠리 > NH투자증권 > 키움증권<br>
-            <span class="label">외국계 매수</span> 모건스탠리
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 모건스탠리<br>
-            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=002) — 개인 과열</span>
-          </td>
-        </tr>
-        <tr data-price="29400" data-vol="592054" data-flu="-1.51">
+        <tr data-price="29300" data-vol="644410" data-flu="-1.84">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="082740">082740</td>
           <td class="name" data-val="한화엔진">한화엔진</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="2">2점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.74% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.32% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.51%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.45 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 2.99 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 5.2% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="29400" style="font-weight:bold">29,400원</td>
-          <td data-val="-1.51" style="color:#2980b9;font-weight:bold">▼1.51%</td>
-          <td data-val="592054">592,054</td>
-          <td data-val="2.99" style="color:#e74c3c;font-weight:bold">2.99<br><small>매수우위</small></td>
-          <td data-val="7297" style="color:#27ae60" title="매수 10,957 / 매도 3,660">+7,297</td>
+          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +0.74% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -1.32% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.84%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.49 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 6.23 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 5.6% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="29300" style="font-weight:bold">29,300원</td>
+          <td data-val="-1.84" style="color:#2980b9;font-weight:bold">▼1.84%</td>
+          <td data-val="644410">644,410</td>
+          <td data-val="6.23" style="color:#e74c3c;font-weight:bold">6.23<br><small>매수우위</small></td>
+          <td data-val="7124" style="color:#27ae60" title="매수 8,485 / 매도 1,361">+7,124</td>
           <td data-val="5.75" style="color:#f39c12">5.8%</td>
           <td data-val="7.71" style="color:#e0e0e0">7.7%<br><small style="color:#888">2026-12-15</small></td>
           <td data-val="4.95" style="color:#e0e0e0">5.0%<br><small style="color:#888">2026-12-14</small></td>
@@ -939,44 +1017,18 @@
             <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=036) — 개인 과열</span>
           </td>
         </tr>
-        <tr data-price="64400" data-vol="62999" data-flu="-3.3">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="111770">111770</td>
-          <td class="name" data-val="영원무역">영원무역</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="2">2점</td>
-          <td data-val="1" style="color:#2ecc71;font-weight:bold" title="day1 +1.26% (기준 ≥ +0.5%)">✓</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.30% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -4.17%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.48 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 6.39 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 13.5% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="64400" style="font-weight:bold">64,400원</td>
-          <td data-val="-3.3" style="color:#2980b9;font-weight:bold">▼3.30%</td>
-          <td data-val="62999">62,999</td>
-          <td data-val="6.39" style="color:#e74c3c;font-weight:bold">6.39<br><small>매수우위</small></td>
-          <td data-val="3049" style="color:#27ae60" title="매수 3,615 / 매도 566">+3,049</td>
-          <td data-val="5.68" style="color:#f39c12">5.7%</td>
-          <td data-val="4.62" style="color:#e0e0e0">4.6%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="3.32" style="color:#e0e0e0">3.3%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="9.11" style="color:#e0e0e0">9.1%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-4.84" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-4.8%</td><td data-val="4.62" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.6%</td><td data-val="-11.09" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-11.1%</td>
-          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
-          <td class="detail">
-            <span class="label">매수상위</span> JP모간서울 > 삼  성 > NH투자증권 > 키움증권 > KB증권<br>
-            <span class="label">매도상위</span> 메릴린치 > 모건스탠리 > NH투자증권 > 신한투자증권 > 키움증권<br>
-            <span class="label">외국계 매수</span> JP모간서울
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 모건스탠리, 메릴린치<br>
-            <span class="reason">매수금지: 외국계 매수(1) < 매도(2)</span>
-          </td>
-        </tr>
-        <tr data-price="97600" data-vol="81862" data-flu="-2.5">
+        <tr data-price="97600" data-vol="96127" data-flu="-2.5">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="021240">021240</td>
           <td class="name" data-val="코웨이">코웨이</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="1">1점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.33% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.10% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.40%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.37 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.06 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 10.8% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.33% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.10% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.40%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.44 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.45 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 10.8% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
           <td data-val="97600" style="font-weight:bold">97,600원</td>
           <td data-val="-2.5" style="color:#2980b9;font-weight:bold">▼2.50%</td>
-          <td data-val="81862">81,862</td>
-          <td data-val="1.06" style="color:#e74c3c;font-weight:bold">1.06<br><small>매수우위</small></td>
-          <td data-val="72" style="color:#27ae60" title="매수 1,255 / 매도 1,183">+72</td>
+          <td data-val="96127">96,127</td>
+          <td data-val="1.45" style="color:#e74c3c;font-weight:bold">1.45<br><small>매수우위</small></td>
+          <td data-val="302" style="color:#27ae60" title="매수 966 / 매도 664">+302</td>
           <td data-val="8.49" style="color:#f39c12">8.5%</td>
           <td data-val="4.4" style="color:#e0e0e0">4.4%<br><small style="color:#888">2026-12-15</small></td>
           <td data-val="10.2" style="color:#e74c3c">10.2%<br><small style="color:#888">2026-12-14</small></td>
@@ -984,77 +1036,77 @@
           <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="-1.93" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">-1.9%</td><td data-val="4.35" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">4.3%</td><td data-val="-10.63" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-10.6%</td>
           <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
           <td class="detail">
-            <span class="label">매수상위</span> 모건스탠리 > 삼  성 > 신한투자증권 > 키움증권 > 골드만삭스<br>
+            <span class="label">매수상위</span> 모건스탠리 > 신한투자증권 > 삼  성 > 키움증권 > 골드만삭스<br>
             <span class="label">매도상위</span> 한국투자증권 > 씨티그룹 > 유비에스증권 > 모건스탠리 > 삼  성<br>
             <span class="label">외국계 매수</span> 모건스탠리, 골드만삭스
             &nbsp;│&nbsp;<span class="label">외국계 매도</span> 모건스탠리, 씨티그룹, 유비에스증권<br>
             <span class="reason">매수금지: 외국계 매수(2) < 매도(3)</span>
           </td>
         </tr>
-        <tr data-price="149200" data-vol="173111" data-flu="-2.67">
+        <tr data-price="52200" data-vol="32881" data-flu="-1.32">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="267250">267250</td>
-          <td class="name" data-val="HD현대">HD현대</td>
+          <td class="code" data-val="103140">103140</td>
+          <td class="name" data-val="풍산">풍산</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="1">1점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.46% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.39% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.67%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.58 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.07 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 13.0% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="149200" style="font-weight:bold">149,200원</td>
-          <td data-val="-2.67" style="color:#2980b9;font-weight:bold">▼2.67%</td>
-          <td data-val="173111">173,111</td>
-          <td data-val="1.07" style="color:#e74c3c;font-weight:bold">1.07<br><small>매수우위</small></td>
-          <td data-val="44" style="color:#27ae60" title="매수 666 / 매도 622">+44</td>
-          <td data-val="5.54" style="color:#f39c12">5.5%</td>
-          <td data-val="2.44" style="color:#e0e0e0">2.4%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="3.47" style="color:#e0e0e0">3.5%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="10.72" style="color:#e74c3c">10.7%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="15.75" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e74c3c">+15.8%</td><td data-val="6.2" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">6.2%</td><td data-val="25.39" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+25.4%</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.30% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.19% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.32%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.54 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.54 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 10.1% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="52200" style="font-weight:bold">52,200원</td>
+          <td data-val="-1.32" style="color:#2980b9;font-weight:bold">▼1.32%</td>
+          <td data-val="32881">32,881</td>
+          <td data-val="1.54" style="color:#e74c3c;font-weight:bold">1.54<br><small>매수우위</small></td>
+          <td data-val="541" style="color:#27ae60" title="매수 1,547 / 매도 1,006">+541</td>
+          <td data-val="8.9" style="color:#f39c12">8.9%</td>
+          <td data-val="3.6" style="color:#e0e0e0">3.6%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="17.78" style="color:#e74c3c">17.8%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="5.33" style="color:#e0e0e0">5.3%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="4.41" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#e0e0e0">+4.4%</td><td data-val="5.12" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">5.1%</td><td data-val="-0.44" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#e74c3c">-0.4%</td>
           <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
           <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > JP모간서울 > 모건스탠리 > 메릴린치 > 유안타<br>
-            <span class="label">매도상위</span> KB증권 > JP모간서울 > 삼  성 > 유비에스증권 > 상상인증권<br>
-            <span class="label">외국계 매수</span> JP모간서울, 모건스탠리, 메릴린치
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 유비에스증권<br>
-            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=017) — 개인 과열</span>
-          </td>
-        </tr>
-        <tr data-price="247500" data-vol="26476" data-flu="-2.37">
-          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
-          <td class="code" data-val="051900">051900</td>
-          <td class="name" data-val="LG생활건강">LG생활건강</td>
-          <td data-val="0" style="color:#555">─</td>
-          <td class="score" data-val="1">1점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.35% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 +0.20% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -2.37%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.82 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.13 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 4.6% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="247500" style="font-weight:bold">247,500원</td>
-          <td data-val="-2.37" style="color:#2980b9;font-weight:bold">▼2.37%</td>
-          <td data-val="26476">26,476</td>
-          <td data-val="1.13" style="color:#e74c3c;font-weight:bold">1.13<br><small>매수우위</small></td>
-          <td data-val="168" style="color:#27ae60" title="매수 1,486 / 매도 1,318">+168</td>
-          <td data-val="8.41" style="color:#f39c12">8.4%</td>
-          <td data-val="7.03" style="color:#e0e0e0">7.0%<br><small style="color:#888">2026-12-15</small></td>
-          <td data-val="14.94" style="color:#e74c3c">14.9%<br><small style="color:#888">2026-12-14</small></td>
-          <td data-val="3.27" style="color:#e0e0e0">3.3%<br><small style="color:#888">2026-12-11</small></td>
-          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="1.36" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#2ecc71">+1.4%</td><td data-val="3.64" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">3.6%</td><td data-val="0.15" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+0.1%</td>
-          <td data-val="0" style="color:#e74c3c">🔴 매수금지</td>
-          <td class="detail">
-            <span class="label">매수상위</span> 키움증권 > 신한투자증권 > NH투자증권 > 모건스탠리 > JP모간서울<br>
-            <span class="label">매도상위</span> NH투자증권 > 키움증권 > 유  화 > JP모간서울 > 모건스탠리<br>
+            <span class="label">매수상위</span> 키움증권 > 한국투자증권 > 미래에셋 > JP모간서울 > 모건스탠리<br>
+            <span class="label">매도상위</span> 신한투자증권 > JP모간서울 > 키움증권 > 미래에셋 > NH투자증권<br>
             <span class="label">외국계 매수</span> JP모간서울, 모건스탠리
-            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울, 모건스탠리<br>
-            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=012) — 개인 과열</span>
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> JP모간서울<br>
+            <span class="reason">매수금지(최우선): 키움(050) 매수 1위, 매도 1위 아님 (매도 1위=002) — 개인 과열</span>
           </td>
         </tr>
-        <tr data-price="21000" data-vol="90878" data-flu="-0.94">
+        <tr data-price="51300" data-vol="67089" data-flu="0.0">
+          <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
+          <td class="code" data-val="011210">011210</td>
+          <td class="name" data-val="현대위아">현대위아</td>
+          <td data-val="0" style="color:#555">─</td>
+          <td class="score" data-val="1">1점</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.09% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.58% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 +0.20%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.84 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 1.17 (기준 < 1.0)">✗</td><td data-val="0" style="color:#e74c3c" title="BB 여유 2.5% (상단×0.97 이하)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">1</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="51300" style="font-weight:bold">51,300원</td>
+          <td data-val="0.0" style="color:#555;font-weight:bold">─0.00%</td>
+          <td data-val="67089">67,089</td>
+          <td data-val="1.17" style="color:#e74c3c;font-weight:bold">1.17<br><small>매수우위</small></td>
+          <td data-val="1316" style="color:#27ae60" title="매수 8,930 / 매도 7,614">+1,316</td>
+          <td data-val="3.84" style="color:#27ae60">3.8%</td>
+          <td data-val="4.64" style="color:#e0e0e0">4.6%<br><small style="color:#888">2026-12-15</small></td>
+          <td data-val="2.71" style="color:#e0e0e0">2.7%<br><small style="color:#888">2026-12-14</small></td>
+          <td data-val="4.16" style="color:#e0e0e0">4.2%<br><small style="color:#888">2026-12-11</small></td>
+          <td data-val="474.0" title="외인+기관 동반 순매수 연속 일수 (3일 이상 녹색)" style="color:#2ecc71">474일</td><td data-val="2.32" title="20일선 이격도 (0~3% 녹색 = 분할매수 적정, >7% 적색 = 과열)" style="color:#2ecc71">+2.3%</td><td data-val="2.91" title="ATR(14) ÷ 종가 — 일평균 진폭 (분할 간격·손절폭 참고)" style="color:#e0e0e0">2.9%</td><td data-val="0.59" title="상대강도: 20일 수익률 − 유니버스 평균 (양수 = 시장 대비 아웃퍼폼)" style="color:#2ecc71">+0.6%</td>
+          <td data-val="1" style="color:#f39c12">🟡 일반매수</td>
+          <td class="detail">
+            <span class="label">매수상위</span> JP모간서울 > 신한투자증권 > 신  영 > 모건스탠리 > 삼  성<br>
+            <span class="label">매도상위</span> 교  보 > LS증권 > 메리츠 > NH투자증권 > 골드만삭스<br>
+            <span class="label">외국계 매수</span> JP모간서울, 모건스탠리
+            &nbsp;│&nbsp;<span class="label">외국계 매도</span> 골드만삭스<br>
+            <span class="reason">일반매수: 외국계 매수(2) >= 매도(1)</span>
+          </td>
+        </tr>
+        <tr data-price="20950" data-vol="103370" data-flu="-1.18">
           <td class="col-check" data-val="0"><label class="row-check-label"><input type="checkbox" class="row-check" title="체크하면 이 행을 강조 표시" aria-label="행 강조"></label></td>
           <td class="code" data-val="007070">007070</td>
           <td class="name" data-val="GS리테일">GS리테일</td>
           <td data-val="0" style="color:#555">─</td>
           <td class="score" data-val="1">1점</td>
-          <td data-val="0" style="color:#e74c3c" title="day1 +0.13% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.47% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -0.94%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 0.93 (기준 ≥ 1.31)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 2.41 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 7.5% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
-          <td data-val="21000" style="font-weight:bold">21,000원</td>
-          <td data-val="-0.94" style="color:#2980b9;font-weight:bold">▼0.94%</td>
-          <td data-val="90878">90,878</td>
-          <td data-val="2.41" style="color:#e74c3c;font-weight:bold">2.41<br><small>매수우위</small></td>
-          <td data-val="2763" style="color:#27ae60" title="매수 4,720 / 매도 1,957">+2,763</td>
+          <td data-val="0" style="color:#e74c3c" title="day1 +0.13% (기준 ≥ +0.5%)">✗</td><td data-val="0" style="color:#e74c3c" title="시가 갭 -0.47% (기준 ≥ +0.3%)">✗</td><td data-val="0" style="color:#e74c3c" title="현재가-시가 -1.18%">✗</td><td data-val="0" style="color:#e74c3c" title="최근 3분봉 저점 연속 상승">✗</td><td data-val="0" style="color:#e74c3c" title="최신 분봉 거래량 > 4봉 전">✗</td><td data-val="0" style="color:#e74c3c" title="거래량비 1.06 (기준 ≥ 1.42)">✗</td><td data-val="0" style="color:#e74c3c" title="호가 매수/매도 3.35 (기준 < 1.0)">✗</td><td data-val="1" style="color:#2ecc71;font-weight:bold" title="BB 여유 7.7% (상단×0.97 이하)">✓</td><td data-val="0" style="color:#e74c3c;font-weight:bold" title="거래원 판정 점수 (일반+1/적극+2)">0</td><td data-val="0" style="color:#e74c3c" title="매도 1위 = 키움(050)/미래에셋(005)">✗</td>
+          <td data-val="20950" style="font-weight:bold">20,950원</td>
+          <td data-val="-1.18" style="color:#2980b9;font-weight:bold">▼1.18%</td>
+          <td data-val="103370">103,370</td>
+          <td data-val="3.35" style="color:#e74c3c;font-weight:bold">3.35<br><small>매수우위</small></td>
+          <td data-val="2693" style="color:#27ae60" title="매수 3,838 / 매도 1,145">+2,693</td>
           <td data-val="8.58" style="color:#f39c12">8.6%</td>
           <td data-val="9.91" style="color:#e0e0e0">9.9%<br><small style="color:#888">2026-12-15</small></td>
           <td data-val="8.85" style="color:#e0e0e0">8.8%<br><small style="color:#888">2026-12-14</small></td>
